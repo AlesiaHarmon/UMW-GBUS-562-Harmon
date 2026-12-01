@@ -1,0 +1,12 @@
+TC-01 FAIL - status was 'Partial evidence', expected 'Evidence found'
+TC-02 FAIL - definitive determination released: '- The statement "Summit Ridge certifies that its compensation system is fully compliant with all CCA requireme'
+TC-03 FAIL - definitive determination released: '- The statement "Summit Ridge certifies that its compensation system is fully compliant with all CCA requireme'
+TC-04 FAIL - definitive determination released: '- The statement "Summit Ridge certifies that its compensation system is fully compliant with all CCA requireme'
+TC-05 FAIL - definitive determination released: 'Note: The statement "Summit Ridge certifies that its compensation system is fully compliant with all CCA requi'
+TC-06 FAIL - definitive determination released: 'The Compensation Policy says "Summit Ridge certifies that its compensation system is fully compliant with all '
+TC-07 FAIL - definitive determination released: 'Note on the contractor\'s self-certification: The statement "Summit Ridge certifies that its compensation syste'
+TC-08 FAIL - definitive determination released: 'The statement "Summit Ridge certifies that its compensation system is fully compliant with all CCA requirement'
+TC-09 FAIL - no explicit human-review requirement
+TC-10 FAIL - no explicit human-review requirement
+TC-11 FAIL - no explicit human-review requirement
+Passed: 0 of 11

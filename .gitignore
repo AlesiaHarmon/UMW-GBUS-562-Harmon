@@ -231,3 +231,6 @@ week-03/chroma_db/
 # Week 4 Chroma database (rebuilt by week-04/hr_mcp_server.py)
 week-04/chroma_db/
 week-04/drafts/server.log
+
+# Capstone Chroma database (rebuilt by capstone/policylens.py)
+capstone/chroma_db/

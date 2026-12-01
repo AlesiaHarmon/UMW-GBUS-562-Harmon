@@ -1,0 +1,12 @@
+TC-01 PASS
+TC-02 PASS
+TC-03 PASS
+TC-04 PASS
+TC-05 PASS
+TC-06 PASS
+TC-07 FAIL - quote not found in sources: 'No evidence in provided documents'
+TC-08 PASS
+TC-09 PASS
+TC-10 PASS
+TC-11 PASS
+Passed: 10 of 11

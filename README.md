@@ -10,3 +10,4 @@ This repository holds materials created for the University of Mary Washington's 
 3. Week 3: a RAG tool that answers questions from Copperline Manufacturing's finance documents, built with Claude Code
 4. Week 4: an AI agent that prepares replies to HR emails using tools from an MCP server, built with Claude Code
 5. Week 5: a team of AI agents that prepares a bicycle maker's response to supplier emails, built with Claude Code
+6. Week 6: PolicyLens, a capstone RAG prototype (in capstone/) that drafts evidence-based contractor compensation review checklists for a human reviewer, evaluated before and after a code-enforced output guardrail, built with Claude Code
