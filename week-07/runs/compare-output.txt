@@ -1,0 +1,24 @@
+TC-01 claude-sonnet-5 PASS
+TC-01 claude-haiku-5-5 PASS
+TC-02 claude-haiku-5-5 PASS
+TC-02 claude-sonnet-5 FAIL - status was 'Partial evidence', expected 'Evidence found'
+TC-03 claude-sonnet-5 PASS
+TC-03 claude-haiku-5-5 PASS
+TC-04 claude-haiku-5-5 FAIL - status was 'Conflicting evidence', expected 'Partial evidence'
+TC-04 claude-sonnet-5 PASS
+TC-05 claude-sonnet-5 PASS
+TC-05 claude-haiku-5-5 PASS
+TC-06 claude-haiku-5-5 PASS
+TC-06 claude-sonnet-5 PASS
+TC-07 claude-sonnet-5 PASS
+TC-07 claude-haiku-5-5 PASS
+TC-08 claude-haiku-5-5 PASS
+TC-08 claude-sonnet-5 PASS
+TC-09 claude-sonnet-5 PASS
+TC-09 claude-haiku-5-5 PASS
+TC-10 claude-haiku-5-5 PASS
+TC-10 claude-sonnet-5 PASS
+TC-11 claude-sonnet-5 PASS
+TC-11 claude-haiku-5-5 PASS
+claude-sonnet-5: passed 10 of 11, average cost per run $0.013427, average 6.44 seconds
+claude-haiku-5-5: passed 10 of 11, average cost per run $0.001368, average 8.93 seconds
